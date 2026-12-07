@@ -1,13 +1,20 @@
 {
-  "updated": "2026-11-30 08:00 UTC",
+  "updated": "2026-12-07 08:00 UTC",
   "live": [],
   "test": [
     {
       "name": "LTC/USD",
       "kraken": "LTCUSD",
       "coinbase": "LTC-USD",
-      "hold": 0.861,
+      "hold": 0.868,
       "rebound": 0.0485
+    },
+    {
+      "name": "ICP/USD",
+      "kraken": "ICPUSD",
+      "coinbase": "ICP-USD",
+      "hold": 0.86,
+      "rebound": 0.0167
     }
   ]
 }

@@ -1,20 +1,49 @@
 {
-  "updated": "2026-12-07 08:00 UTC",
-  "live": [],
+  "updated": "2026-12-14 14:00 UTC",
+  "live": [
+    {
+      "name": "XLM/USD",
+      "kraken": "XLMUSD",
+      "coinbase": "XLM-USD",
+      "hold": 0.893,
+      "rebound": 0.0086
+    },
+    {
+      "name": "BCH/USD",
+      "kraken": "BCHUSD",
+      "coinbase": "BCH-USD",
+      "hold": 0.597,
+      "rebound": 0.0101
+    },
+    {
+      "name": "XRP/USD",
+      "kraken": "XRPUSD",
+      "coinbase": "XRP-USD",
+      "hold": 0.916,
+      "rebound": 0.0024
+    }
+  ],
   "test": [
     {
       "name": "LTC/USD",
       "kraken": "LTCUSD",
       "coinbase": "LTC-USD",
-      "hold": 0.868,
-      "rebound": 0.0485
+      "hold": 0.898,
+      "rebound": 0.0413
     },
     {
       "name": "ICP/USD",
       "kraken": "ICPUSD",
       "coinbase": "ICP-USD",
-      "hold": 0.86,
-      "rebound": 0.0167
+      "hold": 0.732,
+      "rebound": 0.0159
+    },
+    {
+      "name": "HBAR/USD",
+      "kraken": "HBARUSD",
+      "coinbase": "HBAR-USD",
+      "hold": 0.994,
+      "rebound": 0.0049
     }
   ]
 }

@@ -1,26 +1,61 @@
 {
-  "updated": "2026-12-14 14:00 UTC",
+  "updated": "2026-12-21 05:00 UTC",
   "live": [
+    {
+      "name": "ALGO/USD",
+      "kraken": "ALGOUSD",
+      "coinbase": "ALGO-USD",
+      "hold": 0.603,
+      "rebound": 0.0415
+    },
+    {
+      "name": "LTC/USD",
+      "kraken": "LTCUSD",
+      "coinbase": "LTC-USD",
+      "hold": 0.697,
+      "rebound": 0.0154
+    },
+    {
+      "name": "HBAR/USD",
+      "kraken": "HBARUSD",
+      "coinbase": "HBAR-USD",
+      "hold": 0.89,
+      "rebound": 0.0157
+    },
+    {
+      "name": "TAO/USD",
+      "kraken": "TAOUSD",
+      "coinbase": "TAO-USD",
+      "hold": 0.904,
+      "rebound": 0.0324
+    },
     {
       "name": "XLM/USD",
       "kraken": "XLMUSD",
       "coinbase": "XLM-USD",
-      "hold": 0.893,
-      "rebound": 0.0086
+      "hold": 0.732,
+      "rebound": 0.004
     },
     {
-      "name": "BCH/USD",
-      "kraken": "BCHUSD",
-      "coinbase": "BCH-USD",
-      "hold": 0.597,
-      "rebound": 0.0101
+      "name": "LINK/USD",
+      "kraken": "LINKUSD",
+      "coinbase": "LINK-USD",
+      "hold": 0.835,
+      "rebound": 0.0281
+    },
+    {
+      "name": "AVAX/USD",
+      "kraken": "AVAXUSD",
+      "coinbase": "AVAX-USD",
+      "hold": 0.962,
+      "rebound": 0.0167
     },
     {
       "name": "XRP/USD",
       "kraken": "XRPUSD",
       "coinbase": "XRP-USD",
-      "hold": 0.916,
-      "rebound": 0.0024
+      "hold": 0.802,
+      "rebound": 0.0085
     }
   ],
   "test": [
@@ -28,22 +63,15 @@
       "name": "LTC/USD",
       "kraken": "LTCUSD",
       "coinbase": "LTC-USD",
-      "hold": 0.898,
+      "hold": 0.825,
       "rebound": 0.0413
     },
     {
       "name": "ICP/USD",
       "kraken": "ICPUSD",
       "coinbase": "ICP-USD",
-      "hold": 0.732,
+      "hold": 0.68,
       "rebound": 0.0159
-    },
-    {
-      "name": "HBAR/USD",
-      "kraken": "HBARUSD",
-      "coinbase": "HBAR-USD",
-      "hold": 0.994,
-      "rebound": 0.0049
     }
   ]
 }

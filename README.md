@@ -84,3 +84,14 @@ Shundan keyin bot har soatda o'zi ishlaydi.
 - Lokal sinov: `pip install -r requirements.txt && python -m pytest -q` (yoki `python tests/test_bot.py`).
 
 ⚠️ Signallar moliyaviy maslahat emas. Har bir savdoda riskni o'zingiz boshqaring.
+
+## Trend strategiyasi (`trend.py`)
+
+SMC signallaridan alohida ishlaydi. Faqat BTC va ETH, kunlik sham, faqat spot BUY.
+
+- **Kirish:** kun oxirgi 20 kunning eng baland yopilishida yopilsa.
+- **Stop:** 20 kunlik oraliqning o'rtasi, kirishdan ko'pi bilan 5% pastda. Faqat yuqoriga ko'tariladi, bot yangi stopni yozib turadi.
+- **Chiqish:** narx stopga tegsa. TP yo'q.
+- **O'chirish:** `config.py` da `TREND_ON = False`.
+
+Sinov: `hisobot/trend_backtest.md` ("Faqat BTC va ETH", N=20, qattiq stop, stop ≤ 5%). Jonli kod backtest bilan bir xilligi: `python test_trend.py`.

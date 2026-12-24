@@ -105,3 +105,15 @@ AM_ENTRY = "fvg_top"        # kirish: fvg_top | fvg_ce (FVG o'rtasi) | ob_top (4
 AM_STOP_BUF_ATR = 0.15      # stop sweep low / OB ostidan 0.15×ATR(4H) pastda
 AM_MIN_RR = 3.0             # oxirgi TP kamida 1:3
 AM_BLOCK_SUPPLY_R = 0.0     # >0: kirishdan shuncha R ichida taklif zonasi bo'lsa — signal yo'q
+
+# --- TREND STRATEGIYASI (trend.py) — Donchian kanali, kunlik sham, faqat spot BUY ---
+# Backtest (2016–2026, BTC va ETH, har tomonga 0.3% xarajat bilan): 206 savdo, 40% foydali, o'rtacha +1.75R,
+# to'rtala davrda ham musbat. Batafsil: hisobot/trend_backtest.md
+TREND_ON = True             # False — trend signallari o'chadi
+TREND_SYMBOLS = [
+    {"name": "BTC/USD", "ticker": "XBTUSD"},
+    {"name": "ETH/USD", "ticker": "ETHUSD"},
+]
+TREND_N = 20                # kanal uzunligi (kun)
+TREND_MAX_STOP_PCT = 5.0    # stop kirishdan ko'pi bilan 5% pastda
+TREND_STOP_STEP_PCT = 1.0   # stop kamida 1% ko'tarilganda xabar yuboriladi (mayda o'zgarish bezovta qilmasin)

@@ -16,6 +16,7 @@ from data import fetch
 import abdu_model
 from strategy import analyze, btc_gate
 import telegram
+import trend
 from telegram import format_signal, send
 
 STATE_FILE = Path(__file__).with_name("state.json")
@@ -228,6 +229,11 @@ def run() -> int:
             print(f"✅ {sig.symbol}: signal yuborildi ({sig.score} ta sabab)")
     for sig in candidates[limit:]:
         print(f"· {sig.symbol}: limit tufayli yuborilmadi ({sig.score} ta sabab)")
+    if cfg.TREND_ON:
+        try:
+            sent += trend.run(state)
+        except Exception:
+            print(f"Trend strategiyasida xato:\n{traceback.format_exc()}")
     if active:
         state[ACTIVE] = active
     else:

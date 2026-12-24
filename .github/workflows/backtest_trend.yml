@@ -1,0 +1,36 @@
+name: Trend strategiyasi backtest
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["trend-strategiya"]
+    paths:
+      - "backtest_trend.py"
+      - ".github/workflows/backtest_trend.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        qism: [trend, smc]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python backtest_trend.py ${{ matrix.qism }}
+      - name: Hisobotni saqlash
+        run: |
+          git config user.name "abdu-invest-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add hisobot
+          git commit -m "Backtest hisoboti: ${{ matrix.qism }}" || exit 0
+          git pull --rebase
+          git push

@@ -1,61 +1,47 @@
 {
-  "updated": "2026-12-21 05:00 UTC",
+  "updated": "2026-12-28 06:00 UTC",
   "live": [
     {
       "name": "ALGO/USD",
       "kraken": "ALGOUSD",
       "coinbase": "ALGO-USD",
-      "hold": 0.603,
-      "rebound": 0.0415
+      "hold": 0.675,
+      "rebound": 0.0483
     },
     {
       "name": "LTC/USD",
       "kraken": "LTCUSD",
       "coinbase": "LTC-USD",
-      "hold": 0.697,
-      "rebound": 0.0154
-    },
-    {
-      "name": "HBAR/USD",
-      "kraken": "HBARUSD",
-      "coinbase": "HBAR-USD",
-      "hold": 0.89,
-      "rebound": 0.0157
-    },
-    {
-      "name": "TAO/USD",
-      "kraken": "TAOUSD",
-      "coinbase": "TAO-USD",
-      "hold": 0.904,
-      "rebound": 0.0324
+      "hold": 0.735,
+      "rebound": 0.0238
     },
     {
       "name": "XLM/USD",
       "kraken": "XLMUSD",
       "coinbase": "XLM-USD",
-      "hold": 0.732,
-      "rebound": 0.004
+      "hold": 0.788,
+      "rebound": 0.0086
     },
     {
       "name": "LINK/USD",
       "kraken": "LINKUSD",
       "coinbase": "LINK-USD",
-      "hold": 0.835,
-      "rebound": 0.0281
-    },
-    {
-      "name": "AVAX/USD",
-      "kraken": "AVAXUSD",
-      "coinbase": "AVAX-USD",
-      "hold": 0.962,
-      "rebound": 0.0167
+      "hold": 0.755,
+      "rebound": 0.0302
     },
     {
       "name": "XRP/USD",
       "kraken": "XRPUSD",
       "coinbase": "XRP-USD",
-      "hold": 0.802,
-      "rebound": 0.0085
+      "hold": 0.837,
+      "rebound": 0.0121
+    },
+    {
+      "name": "SOL/USD",
+      "kraken": "SOLUSD",
+      "coinbase": "SOL-USD",
+      "hold": 0.885,
+      "rebound": 0.0091
     }
   ],
   "test": [
@@ -63,15 +49,15 @@
       "name": "LTC/USD",
       "kraken": "LTCUSD",
       "coinbase": "LTC-USD",
-      "hold": 0.825,
+      "hold": 0.805,
       "rebound": 0.0413
     },
     {
       "name": "ICP/USD",
       "kraken": "ICPUSD",
       "coinbase": "ICP-USD",
-      "hold": 0.68,
-      "rebound": 0.0159
+      "hold": 0.651,
+      "rebound": 0.0315
     }
   ]
 }

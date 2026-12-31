@@ -109,7 +109,7 @@ AM_BLOCK_SUPPLY_R = 0.0     # >0: kirishdan shuncha R ichida taklif zonasi bo'ls
 # --- TREND STRATEGIYASI (trend.py) — Donchian kanali, kunlik sham, faqat spot BUY ---
 # Backtest (2016–2026, BTC va ETH, har tomonga 0.3% xarajat bilan): 206 savdo, 40% foydali, o'rtacha +1.75R,
 # to'rtala davrda ham musbat. Batafsil: hisobot/trend_backtest.md
-TREND_ON = True             # False — trend signallari o'chadi
+TREND_ON = False            # Egasi so'rovi bilan o'chirilgan (2027-01-01): trend signallari umuman yuborilmaydi
 TREND_SYMBOLS = [
     {"name": "BTC/USD", "ticker": "XBTUSD"},
     {"name": "ETH/USD", "ticker": "ETHUSD"},
